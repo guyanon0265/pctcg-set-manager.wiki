@@ -4,6 +4,8 @@ Game feed:
 The game consists of 6 zones:
 Hand (red icon), Deck (green icon), Discard (blue icon), Prize Zone (purple icon), Lost Zone (black icon), and Energy Zone (white icon).
 
+The Frozen status condition is simply a Water/Ice version of Paralyzed.
+
 # How to play
 ## Standard
 Standard Pokemon TCG rules (60 card deck, 6 prize cards, etc) are the default.  
