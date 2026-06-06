@@ -1,5 +1,5 @@
 # Introduction
-Game feed:  
+Game feed: https://www.myget.org/F/pctcg/api/v2  
 
 The game consists of 6 zones:
 Hand (red icon), Deck (green icon), Discard (blue icon), Prize Zone (purple icon), Lost Zone (black icon), and Energy Zone (white icon).
