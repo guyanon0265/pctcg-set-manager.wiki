@@ -1,0 +1,1 @@
+"Pokémon" and all related names, logos, card designs, character names, imagery, and trademarks are the sole and exclusive property of Nintendo and their respective owners.
